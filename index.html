@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans+Ol+Chiki:wght@400..700&display=swap"
+        rel="stylesheet">
+    
+        <script src="https://kit.fontawesome.com/a0994db117.js" crossorigin="anonymous"></script>
+    
+        <title>Document</title>
+    <link rel="icon" href="img/Logo.png">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-maskot">
+            <div class="container">
+                <a href="#" class="navbar-brand d-flex align-items-center gap-2">
+                    <img src="img/Logo.png" alt="Logo Maskot" class="logo">
+                    <span class="marca">Maskot</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-3">
+                        <li class="nav-item"> <a class="nav-link opcion-menu" href="#">Inicio</a></li>
+                        <li class="nav-item"> <a class="nav-link opcion-menu" href="#">Servicios</a></li>
+                        <li class="nav-item"> <a class="nav-link opcion-menu" href="#">Contáctenos</a></li>
+                        <li class="nav-item">
+                            <button class="btn btn-login-nav" data-bs-toggle="modal" data-bs-target="#loginModal">Login
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-login">
+                <div class="modal-header border-0">
+                    <h2 class="modal-title w-100 text-center">Iniciar Sesión</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form action="">
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="email" placeholder="Ingresa tu correo"
+                                required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="password" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" id="password"
+                                placeholder="Ingresa tu contraseña" required>
+                        </div>
+                        <button type="submit" class="btn btn-login btn-ingresar w-100">Ingresar</button>
+
+                        <div class="d-flex justify-content-between mt-3">
+                            <a href="#" class="link-login">¿Olvidaste tu contraseña?</a>
+                            <a href="registro.html" class="link-login">Registrate</a>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <section class="banner">
+        <h1>Veterinaria Maskot</h1>
+        <p>El mejor servicio para tu mascota</p>
+    </section>
+
+    <main>
+
+        <section class="container py-5" id="inicio">
+            <p class="texto-inicio">Buscas la mejor atención para tu mascota? En <span class="nombre">Maskot</span>  ofrecemos servicios médicos integrales que incluyen consulta general, vacunación, cirugías y urgencias. Nuestro equipo de profesionales combina experiencia y amor por los animales para garantizar que tu compañero de cuatro patas reciba un cuidado seguro, confiable y de la más alta calidad. ¡Agenda tu cita hoy y dale el bienestar que merece!</p>
+        </section>
+
+        <section class="container py-5" id="servicios">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card tarjeta h-100 text-center">
+                        <img src="img/bulldog.png" class="card-img-top img-tarjeta" alt="Mascotas">
+                        <div class="card-body">
+                            <h2>Consultas</h2>
+                            <p>Cuidamos la salud de tu mascota! Agenda hoy su consulta médica de rutina o chequeo general. Recibe atención profesional y con el cariño que tu mejor amigo merece. </p>
+                        </div>
+                    </div>
+                </div>
+
+                         <div class="col-md-4">
+                    <div class="card tarjeta h-100 text-center">
+                        <img src="img/cama.png" class="card-img-top img-tarjeta" alt="Mascotas">
+                        <div class="card-body">
+                            <h2>Accesorios</h2>
+                            <p>¡Consiente a tu mejor amigo! Dale estilo y diversión con nuestra variedad de accesorios: collares, juguetes, camas y más. Encuentra calidad y comodidad para su día a día aquí.  </p>
+                        </div>
+                    </div>
+                </div>
+                         <div class="col-md-4">
+                    <div class="card tarjeta h-100 text-center">
+                        <img src="img/comida.png" class="card-img-top img-tarjeta" alt="Mascotas">
+                        <div class="card-body">
+                            <h2>Alimento </h2>
+                            <p>Nutrición y energía para tu mascota! Te ofrecemos el mejor alimento para mantener a tu compañero fuerte, sano y feliz. Contamos con marcas de calidad adaptadas a su edad y tamaño. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="formulario py-5">
+    <div class="container">
+        <div class="row align-items-center shadow-lg rounded-4 overflow-hidden bg-white">
+
+            <div class="col-md-6 bloque-domicilio-info">
+                <h2>Domicilios para tu mascota</h2>
+
+                <p>
+                    Recibe alimentos, accesorios y productos esenciales sin salir de casa.
+                    En Maskot llevamos el bienestar de tu mascota hasta tu puerta.
+                </p>
+
+               
+            </div>
+
+            <div class="col-md-6 p-5">
+
+                <form action="" class="formularioC">
+
+                    <h2>Domicilios Maskot</h2>
+
+                    <p class="descripcion-formulario">
+                        Solicita tu pedido y programa la entrega.
+                    </p>
+
+                    <input type="text"
+                        class="form-control mb-3"
+                        placeholder="Escribe tu nombre"
+                        minlength="3"
+                        maxlength="30"
+                        required>
+
+                    <input type="email"
+                        class="form-control mb-3"
+                        placeholder="Escribe tu correo"
+                        required>
+
+                    <input type="number"
+                        class="form-control mb-3"
+                        placeholder="Cantidad"
+                        min="1"
+                        max="20"
+                        required>
+
+                    <input type="text"
+                        class="form-control mb-3"
+                        placeholder="Dirección de entrega"
+                        minlength="5"
+                        maxlength="80"
+                        required>
+
+                    <textarea
+                        class="form-control mb-4"
+                        rows="3"
+                        maxlength="150"
+                        placeholder="Observaciones adicionales"></textarea>
+
+                    <button type="submit" class="btn btn-solicitar">
+                        Solicitar domicilio
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+        <section class="container">
+            <p class="textoF">
+                ¡Haz tu pedido de forma rápida y sencilla! Escríbenos para solicitar tus alimentos, 
+                accesorios o medicamentos favoritos. Nos encargamos de todo para que tu mascota nunca se quede sin lo que necesita. 
+                <b> ¡Contáctanos ahora y programa tu entrega! </b>
+            </p>
+        </section>
+    <section class="container py-5">
+        <div class="row align-items-center g-4">
+            <div class="col-md-4 text-center">
+                <img src="img/perro.png" class="img-fluid perro" alt="">
+            </div>
+
+            <div class="col-md-8">
+                <h2 class="titulo-mapa">Tienda de Mascotas</h2>
+                <div class="mapa-contenedor">
+                   <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.991787397108!2d-74.11487292526179!3d4.595493195379156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9b679acf7cc5%3A0xa73fc7ab61161cf9!2sSENA%20complejo%20sur%20Centro%20de%20Electricidad%20Electr%C3%B3nica%20y%20Telecomunicaciones!5e0!3m2!1ses-419!2sco!4v1781880245730!5m2!1ses-419!2sco%22"
+                            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+ 
+                </div>
+            </div>
+        </div>
+
+  
+    </section>
+    
+    </main>
+
+    <footer id="contacto">
+        <div class="container">
+            <div class="row text-white  text-center g-4">
+                <div class="col-md-4">
+                    <h2>Redes Sociales</h2>
+                    <p><i class="fa-brands fa-instagram"></i>@Maskot</p>
+                    <p><i class="fa-brands fa-google"></i>www.maskot.com</p>
+                </div>
+
+                   <div class="col-md-4">
+                    <h2>Contacto</h2>
+                    <p><i class="fa-solid fa-mobile-screen"></i>+57 3002148970</p>
+                    <p><i class="fa-regular fa-envelope"></i>Maskot@maskot.net.co</p>
+                </div>
+                
+                         <div class="col-md-4">
+                    <h2>Ubicación</h2> 
+                    <p><i class="fa-solid fa-location-dot"></i>Bogotá DC</p>
+                    <p><i class="fa-solid fa-earth-americas"></i>Colombia</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script src="js/login.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
