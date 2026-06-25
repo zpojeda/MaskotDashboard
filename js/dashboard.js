@@ -1,5 +1,23 @@
 $(document).ready(function(){
-    $('#tablaUsuarios').DataTable({
+    
+     const tabla = $('#tablaUsuarios').DataTable({
+         
+        dom: '<"tabla-superior"f>rt<"tabla-inferior"ip>',
+
+        buttons: [
+            {
+                extend: 'print',
+                title: 'Reporte de Usuarios - Veterinaria Maskot',
+                exportOptions: {
+                    columns: [0, 1, 2, 3],
+                    modifier: {
+                        search: 'applied',
+                        order: 'applied'
+                    }
+                }
+            }
+        ],
+
         language: {
             search: "Buscar:",
             lengthMenu: "Mostrar _MENU_ registros",
@@ -15,4 +33,10 @@ $(document).ready(function(){
             }
         }
     });
+
+
+    $('#btnImprimir').on('click', function(){
+        tabla.button('.buttons-print').trigger();
+    });
+
 });

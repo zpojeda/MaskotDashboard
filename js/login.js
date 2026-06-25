@@ -4,7 +4,7 @@
 // &&
 //Swal.fire() modernos
 
-// wndow.location.href
+// window.location.href
 
 
 document.querySelector('.btn-ingresar').addEventListener('click', function(event){
@@ -34,6 +34,17 @@ if(email === 'admin@maskot.com' && password === '12345'){
         confirmButtonColor: '#DD403A'
     }).then(() =>{
         window.location.href='Administrador/dashboard.html';
+    });
+
+    }else if(email === 'cliente@maskot.com' && password === '12345'){
+
+    Swal.fire({
+        icon:'success',
+        title:'Inicio Exitoso',
+        text: 'Bienvenido Cliente',
+        confirmButtonColor: '#DD403A'
+    }).then(() =>{
+        window.location.href='cliente/cliente.html';
     });
 
 
